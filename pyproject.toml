@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-to-csv-converter"
+version = "1.0.0"
+description = "Convert JSON and NDJSON data to flat CSV files with Polars"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "polars>=1.0",
+]
+
+[project.scripts]
+json-to-csv = "convert_json_to_csv:main"
+
+[tool.setuptools]
+py-modules = ["convert_json_to_csv"]
