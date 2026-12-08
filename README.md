@@ -18,7 +18,13 @@ collisions, making it useful for turning semi-structured JSON exports into tabul
 
 This project requires Python 3.10 or newer.
 
-Clone or download the project, then create and activate a virtual environment:
+Install the published package from [PyPI](https://pypi.org/project/json-to-csv-converter/1.0.0/):
+
+```bash
+python -m pip install json-to-csv-converter
+```
+
+Alternatively, clone or download the project source, then create and activate a virtual environment:
 
 ```bash
 python3 -m venv .venv
